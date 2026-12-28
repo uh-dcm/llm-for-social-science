@@ -47,6 +47,7 @@ Austin, A., Hohe, E., Kennedy, R., Litman, L., Minozzi, W., & Moses, L. (2026). 
 #### Materials
 
 * Wang, A., Morgenstern, J., & Dickerson, J. P. (2025). Large language models that replace human participants can harmfully misportray and flatten identity groups. Nature Machine Intelligence, 7(3), 400–411. https://doi.org/10.1038/s42256-025-00986-z
+* Barrie, C., Palaiologou, E., & Törnberg, P. (2026). Prompt stability scoring for text annotation with large language models. Political Science Research and Methods, 1–15. https://doi.org/10.1017/psrm.2026.10159
 
 ### Research practices when using LLMs for social science
 
